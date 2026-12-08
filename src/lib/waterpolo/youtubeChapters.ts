@@ -218,9 +218,8 @@ export function buildYouTubeChapters(
 
   const descriptionText = filtered
     .map((ch) => `${ch.timestamp} ${ch.title}`)
-    .join('
-');
-
+    .join('\n');
+  
   return {
     chapters: filtered,
     descriptionText,
